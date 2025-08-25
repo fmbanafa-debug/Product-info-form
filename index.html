@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Information Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+            background-color: #f0f0f0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .form-container {
+            background-color: #ffffff;
+            border: 2px solid #ccc;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            max-width: 700px;
+            width: 100%;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+        .form-section {
+            margin-bottom: 30px;
+        }
+        .form-section h3 {
+            font-size: 1.2em;
+            color: #555;
+            border-bottom: 1px dashed #ccc;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            font-weight: normal;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #666;
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+            transition: border-color 0.3s;
+        }
+        input[type="text"]:focus {
+            border-color: #007bff;
+            outline: none;
+        }
+        .radio-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+        .radio-group label {
+            font-weight: normal;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            color: #333;
+        }
+        .radio-group input[type="radio"] {
+            margin-right: 8px;
+            transform: scale(1.2);
+        }
+        .submit-button {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .submit-button:hover {
+            background-color: #0056b3;
+        }
+        /* Make the form responsive for smaller screens */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            .form-container {
+                border-radius: 0;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Product Information Form</h2>
+    <!-- The form will now open the user's default email client on submission -->
+    <form id="productForm" action="mailto:fmabanafa@gmail.com" method="post" enctype="text/plain">
+        <!-- Section for Product Tradename -->
+        <div class="form-section">
+            <h3>Product Tradename</h3>
+            <div class="form-group">
+                <label for="main_product_trade_name">Main Product Trade Name</label>
+                <input type="text" id="main_product_trade_name" name="Main Product Trade Name" placeholder="Enter product trade name">
+            </div>
+        </div>
+
+        <!-- Section for Country of Origin -->
+        <div class="form-section">
+            <h3>Country of Origin</h3>
+            <div class="form-group">
+                <label>Is Saudi Arabia the country of origin?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="Is Saudi Arabia the country of origin?" value="yes"> Yes</label>
+                    <label><input type="radio" name="Is Saudi Arabia the country of origin?" value="no"> No</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section for Licensing and Registration -->
+        <div class="form-section">
+            <h3>Licensing and Registration</h3>
+            <div class="form-group">
+                <label>Is this product under license?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="Is this product under license?" value="yes"> Yes</label>
+                    <label><input type="radio" name="Is this product under license?" value="no"> No</label>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Is this product registered in GCC?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="Is this product registered in GCC?" value="yes"> Yes</label>
+                    <label><input type="radio" name="Is this product registered in GCC?" value="no"> No</label>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Is this product registered in SRA?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="Is this product registered in SRA?" value="yes"> Yes</label>
+                    <label><input type="radio" name="Is this product registered in SRA?" value="no"> No</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section for Product Status -->
+        <div class="form-section">
+            <h3>Product Status</h3>
+            <div class="form-group">
+                <label>Is this product a 1st or 2nd generic?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="Is this product a 1st or 2nd generic?" value="yes"> Yes</label>
+                    <label><input type="radio" name="Is this product a 1st or 2nd generic?" value="no"> No</label>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Is this product a 2nd Brand?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="Is this product a 2nd Brand?" value="yes"> Yes</label>
+                    <label><input type="radio" name="Is this product a 2nd Brand?" value="no"> No</label>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Is this product from the SFDA exemption list?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="Is this product from the SFDA exemption list?" value="yes"> Yes</label>
+                    <label><input type="radio" name="Is this product from the SFDA exemption list?" value="no"> No</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section for Scientific & Development Information -->
+        <div class="form-section">
+            <h3>Scientific & Development Information</h3>
+            <div class="form-group">
+                <label>Was there any scientific advice given by the SFDA for this medicinal product?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="Was there any scientific advice given by the SFDA for this medicinal product?" value="yes"> Yes</label>
+                    <label><input type="radio" name="Was there any scientific advice given by the SFDA for this medicinal product?" value="no"> No</label>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Is there a pediatric development program for this medicinal product?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="Is there a pediatric development program for this medicinal product?" value="yes"> Yes</label>
+                    <label><input type="radio" name="Is there a pediatric development program for this medicinal product?" value="no"> No</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section for Review Process -->
+        <div class="form-section">
+            <h3>Review Process</h3>
+            <div class="form-group">
+                <label>Is this product a candidate for the Priority Review process?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="Is this product a candidate for the Priority Review process?" value="yes"> Yes</label>
+                    <label><input type="radio" name="Is this product a candidate for the Priority Review process?" value="no"> No</label>
+                </div>
+            </div>
+        </div>
+
+        <button type="submit" class="submit-button">Submit & Share</button>
+    </form>
+</div>
+
+<!-- The JavaScript has been removed as it's no longer needed for the email functionality -->
+
+</body>
+</html>
